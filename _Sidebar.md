@@ -6,6 +6,10 @@
 ## 插件集合
 
 * [sign插件](https://github.com/Dromara/soul/wiki/Sign%E6%8F%92%E4%BB%B6)
+* [monitor插件](https://github.com/Dromara/soul/wiki/monitor%E6%8F%92%E4%BB%B6)
+* [waf插件](https://github.com/Dromara/soul/wiki/waf%E6%8F%92%E4%BB%B6)
+* [限流插件](https://github.com/Dromara/soul/wiki/RateLimiter%E6%8F%92%E4%BB%B6)
+* [rewrite插件](https://github.com/Dromara/soul/wiki/Rewrite%E6%8F%92%E4%BB%B6)
 
 ## 使用文档
 
