@@ -12,6 +12,9 @@
 * [monitor插件](https://github.com/Dromara/soul/wiki/monitor%E6%8F%92%E4%BB%B6)
 * [waf插件](https://github.com/Dromara/soul/wiki/waf%E6%8F%92%E4%BB%B6)
 * [限流插件](https://github.com/Dromara/soul/wiki/RateLimiter%E6%8F%92%E4%BB%B6)
+* [divide插件](https://github.com/Dromara/soul/wiki/divide%E6%8F%92%E4%BB%B6)
+* [dubbo插件](https://github.com/Dromara/soul/wiki/dubbo%E6%8F%92%E4%BB%B6)
+* [springcloud插件](https://github.com/Dromara/soul/wiki/springcloud%E6%8F%92%E4%BB%B6)
 * [rewrite插件](https://github.com/Dromara/soul/wiki/Rewrite%E6%8F%92%E4%BB%B6)
 
 ## 使用文档
