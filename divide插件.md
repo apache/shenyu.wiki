@@ -1,4 +1,4 @@
-* divide插件定位是一个http代理插件，它根据请求参数匹配到规则，然后进行响应式的代理调用。
+* divide插件定位是一个http代理插件，当请求头的rpcType为http的时候,并且插件开启的时候，它根据请求参数匹配到规则，然后进行响应式的代理调用。
 
 * divide的选择器列图：
     ![](https://yu199195.github.io/images/soul/divide-selector.png)
