@@ -22,6 +22,7 @@
 
 ## 部署文档
 
+* [Soul启动](https://github.com/Dromara/soul/wiki/%E9%83%A8%E7%BD%B2%E6%96%87%E6%A1%A3)
 
 ## 开发文档
 * [Soul扩展开发](https://github.com/Dromara/soul/wiki/soul%E6%8F%92%E4%BB%B6%E6%89%A9%E5%B1%95)
