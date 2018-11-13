@@ -13,3 +13,5 @@
        * Hystrix ： 进行Springcloud http调用时候熔断器的参数。
 
        * Springcloud配置：这就是Springcoud的配置,serviceId为springcloud在注册中心的serviceId。
+
+* 使用Springcloud插件注意：需要在Soul-bootstrap配置上你的eureka注册中心。
