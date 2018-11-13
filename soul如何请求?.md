@@ -1,5 +1,8 @@
 * soul有对请求有自己的特殊处理，[请求参数](https://github.com/Dromara/soul/wiki/%E8%AF%B7%E6%B1%82%E5%8F%82%E6%95%B0%E4%BB%8B%E7%BB%8D)。
 
+* [启动admin](https://github.com/Dromara/soul/wiki/%E5%90%AF%E5%8A%A8admin)。在请求前，请确保在admin后台开启了相应的插件，是否在相应的插件配置了规则  
+
+* [启动soul](https://github.com/Dromara/soul/wiki/%E5%90%AF%E5%8A%A8soul)
 
 * Http请求头(header)设置：
 
@@ -27,8 +30,12 @@
   
      * 如果是http,springcloud请求，那么body的设置，就是你真实需要填写的数据，soul在代理的时候，会把你的body数据，传递给真实调用者。
 
-     * 如果是dubbo调用，那么数据格式为:
-     
+     * 如果是dubbo调用，那么数据格式参考[dubbo插件](https://github.com/Dromara/soul/wiki/dubbo%E6%8F%92%E4%BB%B6)
+
+
+
+
+  
 
 
 
