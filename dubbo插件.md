@@ -13,3 +13,41 @@
        * Hystrix ： 进行dubbo泛化调用时候熔断器的参数。
 
        * dubbo配置：这就是dubbo的配置，注册地址请填写zookeeper的地址。其他的我不说，我相信你们也懂。。
+
+* dubbo参数协议,在http body中 请求的数据格式为  
+
+```java
+      {
+    "interfaceName":"org.dromara.soul.test.dubbo.api.service.DubboTestService",
+    "method":"insert",
+    "paramClass":"[org.dromara.soul.test.dubbo.api.entity.DubboTest]",
+    "classParams":[
+        {
+            "id":"xxxx",
+            "name":"xiaoyu"
+        }
+    ],
+    "params":{
+        "java.lang.String":[
+            "aaa",
+            "1bnbb"
+        ],
+        "java.lang.Integer":"1"       
+    }
+}
+
+```
+*   interfaceName，method 字段为必填，意思是你请求的接口与方法。
+
+*   paramClass 意思是如果你请求的方法参数是一个java对象，那么这里填写你java对象的路径。
+
+*    classParams 意思是你请求java对象参数的属性，用json表示。
+
+*   params  这个字段是你的请求参数类型，比如你的参数是一个String，Int 等。 如果是连续相同类型的参数，那么就要写成一个数组。
+
+* soul网关会根据你的请求参数进行dubbo的泛化调用，然后把结果返回。
+
+* dubbo使用参数类型建议，如果是很复杂的对象，建议使用String，参数填写json字符串，然后在提供方进行解析字符串。
+
+
+    
