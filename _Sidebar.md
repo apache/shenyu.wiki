@@ -17,13 +17,14 @@
 * [springcloud插件](https://github.com/Dromara/soul/wiki/springcloud%E6%8F%92%E4%BB%B6)
 * [rewrite插件](https://github.com/Dromara/soul/wiki/Rewrite%E6%8F%92%E4%BB%B6)
 
-## 使用文档
-
-
 ## 部署文档
 
 * [启动soul-admin](https://github.com/Dromara/soul/wiki/%E5%90%AF%E5%8A%A8admin)
 * [启动soul-server](https://github.com/Dromara/soul/wiki/%E5%90%AF%E5%8A%A8soul)
+
+## 使用文档
+  [请求网关](https://github.com/Dromara/soul/wiki/soul%E5%A6%82%E4%BD%95%E8%AF%B7%E6%B1%82%3F)
+
 
 ## 开发文档
 * [Soul扩展开发](https://github.com/Dromara/soul/wiki/soul%E6%8F%92%E4%BB%B6%E6%89%A9%E5%B1%95)
