@@ -1,1 +1,1 @@
-**wiki 不再更新，请查看 soul 官方文档：https://dromara.org/zh-cn/docs/soul/soul.html**
+**This wiki is no longer updated, please check the official document: https://dromara.org/zh-cn/docs/soul/soul.html**
