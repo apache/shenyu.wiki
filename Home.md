@@ -1,1 +1,1 @@
-**This wiki is no longer updated, please check the official document: https://dromara.org/zh-cn/docs/soul/soul.html**
+**This wiki is no longer updated, please check the official document: https://shenyu.apache.org**
